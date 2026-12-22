@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Content licensed under (CC BY-SA 4.0)</copyright>
-    <lastBuildDate>Mon, 08 Jun 2026 23:55:11 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:09:06 +0100</lastBuildDate>
     <atom:link href="https://gagor.pro/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Invincible</title>
+      <link>https://gagor.pro/book/2026/the-invincible/</link>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gagor.pro/book/2026/the-invincible/</guid>
+      <description>&lt;figure style=&#34;display:flex;&#34;&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/book-cover.webp&#34;
+         alt=&#34;Cover of book The Invincible by Stanisław Lem&#34; width=&#34;220&#34;/&gt; &lt;figcaption style=&#34;margin-left: 1em; float: right;&#34;&gt;
+            &lt;q&gt;The Invincible&lt;/q&gt;&lt;p&gt;Author: Stanisław Lem&lt;/p&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;My friend recommended me this book: saying you would be surprised, how accurate it was about future when you consider it was written in 1964. He was right.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m a sci-fi fan, but I wasn&amp;rsquo;t lucky with Lem. I&amp;rsquo;ve read, or at least tried to read &amp;ldquo;Solaris&amp;rdquo; many years ago and it somehow didn&amp;rsquo;t stick. I&amp;rsquo;m pretty sure I&amp;rsquo;ve read &amp;ldquo;Captain Pirx&amp;rdquo;. Despite Lem being a great author, I just don&amp;rsquo;t remember those books as signifincant in any way. I don&amp;rsquo;t remember them at all.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Managing Humans</title>
       <link>https://gagor.pro/book/2026/managing-humans/</link>
@@ -85,8 +99,23 @@
       <description>&lt;div class=&#34;bookmarks-container h-feed&#34;&gt;&lt;div class=&#34;bookmark-year&#34;&gt;
     &lt;h2 class=&#34;bookmark-year-header&#34; id=&#34;year-2026&#34;&gt;
         &lt;a class=&#34;archive-header-link&#34; href=&#34;#year-2026&#34;&gt;2026&lt;/a&gt;
-        &lt;sup class=&#34;archive-count&#34;&gt;&amp;nbsp;58&lt;/sup&gt;
+        &lt;sup class=&#34;archive-count&#34;&gt;&amp;nbsp;59&lt;/sup&gt;
     &lt;/h2&gt;&lt;div class=&#34;bookmark-month&#34;&gt;
+    &lt;h3 class=&#34;bookmark-month-header&#34; id=&#34;month-2026-11 2026-11-2026-11&#34;&gt;
+        &lt;a class=&#34;archive-header-link&#34; href=&#34;#month-2026-11%202026-11-2026-11&#34;&gt;November&lt;/a&gt;
+        &lt;sup class=&#34;archive-count&#34;&gt;&amp;nbsp;1&lt;/sup&gt;
+    &lt;/h3&gt;
+    &lt;div class=&#34;bookmark-entries&#34;&gt;&lt;article class=&#34;bookmark-entry h-entry h-bookmark&#34;&gt;&lt;a class=&#34;u-url&#34; href=&#34;https://www.highagency.com/&#34; hidden&gt;&lt;/a&gt;&lt;div class=&#34;bookmark-row&#34;&gt;
+                &lt;span class=&#34;bookmark-title p-name&#34;&gt;
+                    &lt;a class=&#34;u-bookmark-of&#34; href=&#34;https://www.highagency.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;High Agency In 30 Minutes&lt;/a&gt;
+                &lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&#34;bookmark-tags-row&#34;&gt;
+                &lt;span class=&#34;bookmark-date-inline&#34;&gt;2026-11-19&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/article&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;div class=&#34;bookmark-month&#34;&gt;
     &lt;h3 class=&#34;bookmark-month-header&#34; id=&#34;month-2026-06 2026-06-2026-06&#34;&gt;
         &lt;a class=&#34;archive-header-link&#34; href=&#34;#month-2026-06%202026-06-2026-06&#34;&gt;June&lt;/a&gt;
         &lt;sup class=&#34;archive-count&#34;&gt;&amp;nbsp;4&lt;/sup&gt;
@@ -2158,11 +2187,11 @@
         d=&#34;M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22&#34;&gt;
     &lt;/path&gt;
 &lt;/svg&gt;
-            &lt;a href=&#34;https://github.com/tgagor/hugo-shortcode-kofi&#34; target=&#34;_blank&#34;&gt;tgagor/hugo-shortcode-kofi&lt;/a&gt;
-             - A collection of custom shortcodes tailored for Hugo static site generator, designed to seamlessly integrate Ko-fi buttons and widgets into any blog post
+            &lt;a href=&#34;https://github.com/tgagor/action-crosspost&#34; target=&#34;_blank&#34;&gt;tgagor/action-crosspost&lt;/a&gt;
+             - Automatically submits recent posts from your Blog to variety of social networks like: Bluesky,  Mastodon, Twitter, LinedIn, Discord, Telgram, Dev.to.
             &lt;div class=&#34;shortcode-icons-badges&#34;&gt;
-              &lt;img alt=&#34;GitHub Repo stars&#34; src=&#34;https://img.shields.io/github/stars/tgagor/hugo-shortcode-kofi?style=flat-square&#34;&gt;
-              &lt;img alt=&#34;GitHub Repo forks&#34; src=&#34;https://img.shields.io/github/forks/tgagor/hugo-shortcode-kofi?style=flat-square&#34;&gt;
+              &lt;img alt=&#34;GitHub Repo stars&#34; src=&#34;https://img.shields.io/github/stars/tgagor/action-crosspost?style=flat-square&#34;&gt;
+              &lt;img alt=&#34;GitHub Repo forks&#34; src=&#34;https://img.shields.io/github/forks/tgagor/action-crosspost?style=flat-square&#34;&gt;
             &lt;/div&gt;
           &lt;/li&gt;
         
@@ -2175,11 +2204,11 @@
         d=&#34;M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22&#34;&gt;
     &lt;/path&gt;
 &lt;/svg&gt;
-            &lt;a href=&#34;https://github.com/tgagor/action-crosspost&#34; target=&#34;_blank&#34;&gt;tgagor/action-crosspost&lt;/a&gt;
-             - Automatically submits recent posts from your Blog to variety of social networks like: Bluesky,  Mastodon, Twitter, LinedIn, Discord, Telgram, Dev.to.
+            &lt;a href=&#34;https://github.com/tgagor/hugo-shortcode-kofi&#34; target=&#34;_blank&#34;&gt;tgagor/hugo-shortcode-kofi&lt;/a&gt;
+             - A collection of custom shortcodes tailored for Hugo static site generator, designed to seamlessly integrate Ko-fi buttons and widgets into any blog post
             &lt;div class=&#34;shortcode-icons-badges&#34;&gt;
-              &lt;img alt=&#34;GitHub Repo stars&#34; src=&#34;https://img.shields.io/github/stars/tgagor/action-crosspost?style=flat-square&#34;&gt;
-              &lt;img alt=&#34;GitHub Repo forks&#34; src=&#34;https://img.shields.io/github/forks/tgagor/action-crosspost?style=flat-square&#34;&gt;
+              &lt;img alt=&#34;GitHub Repo stars&#34; src=&#34;https://img.shields.io/github/stars/tgagor/hugo-shortcode-kofi?style=flat-square&#34;&gt;
+              &lt;img alt=&#34;GitHub Repo forks&#34; src=&#34;https://img.shields.io/github/forks/tgagor/hugo-shortcode-kofi?style=flat-square&#34;&gt;
             &lt;/div&gt;
           &lt;/li&gt;
         
