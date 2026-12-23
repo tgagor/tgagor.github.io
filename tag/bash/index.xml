@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Content licensed under (CC BY-SA 4.0)</copyright>
-    <lastBuildDate>Fri, 05 Jun 2026 13:13:24 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:41:58 +0100</lastBuildDate>
     <atom:link href="https://gagor.pro/tag/bash/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ollama on Ubuntu: The Unprivileged Way</title>
+      <link>https://gagor.pro/2026/12/ollama-on-ubuntu-the-unprivileged-way/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gagor.pro/2026/12/ollama-on-ubuntu-the-unprivileged-way/</guid>
+      <description>Install Ollama as an unprivileged user service on Ubuntu without sudo or system modifications</description>
+    </item>
     <item>
       <title>How to run Terraform providers not meant for Apple Silicon with Rosetta</title>
       <link>https://gagor.pro/2026/05/how-to-run-terraform-providers-not-meant-for-apple-silicon-with-rosetta/</link>
