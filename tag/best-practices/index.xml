@@ -83,7 +83,15 @@
 &lt;h3 id=&#34;benefits-of-git-pull---rebase&#34;&gt;Benefits of &lt;code&gt;git pull --rebase&lt;/code&gt;&lt;/h3&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Linear History&lt;/strong&gt;: Rebasing applies your local commits on top of the upstream changes, creating a straight line of commits without unnecessary merge commits. This makes the project history easier to read and understand.&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Linear History&lt;/strong&gt;: Rebasing applies your local commits on top of the upstream changes, creating a straight line of commits without unnecessary merge commits. This makes the project history easier to read and understand.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;No Merge Commits&lt;/strong&gt;: Regular merges create additional merge commits, which can clutter the commit history, especially if frequent pulls are necessary. Rebase avoids these extra commits.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Single Conflict Resolution&lt;/strong&gt;: With rebase, you only resolve conflicts once. When merging, conflicts can arise multiple times if multiple merges happen, but with rebase, each commit is reapplied one at a time on top of the upstream changes, and conflicts are resolved in the context of the latest code.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Best practices for writing Dockerfiles - Follow &#34;Filesystem Hierarchy Standard&#34;</title>

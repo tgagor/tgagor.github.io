@@ -15,12 +15,12 @@
       <pubDate>Thu, 04 Feb 2016 00:00:00 +0000</pubDate>
       <guid>https://gagor.pro/2016/02/zeitgeist-activity-sqlite-wal-getting-huge/</guid>
       <description>&lt;p&gt;I was looking at backup task running on my desk and saw that it&amp;rsquo;s spending a lot of time on &lt;code&gt;~/.local/share/zeitgeist&lt;/code&gt; directory. I checked and it had 4.6GB:&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;du -sh ~/.local/share/zeitgeist/*
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;118M    activity.sqlite
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;44M     activity.sqlite.bck
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;32K     activity.sqlite-shm
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;4,4G    activity.sqlite-wal
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;311M    fts.index
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;du -sh ~/.local/share/zeitgeist/*
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;118M    activity.sqlite
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;44M     activity.sqlite.bck
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;32K     activity.sqlite-shm
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;4,4G    activity.sqlite-wal
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;311M    fts.index
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;WTF? Fortunately I found &lt;a href=&#34;https://plus.google.com/&amp;#43;AlanPope/posts/BS2KWz78XoC&#34;  target=&#34;_blank&#34;&gt;here&lt;span style=&#34;white-space: nowrap;&#34;&gt;&amp;thinsp;&lt;svg
             style=&#34;height: 0.7em; width: 0.7em;&#34; focusable=&#34;false&#34; data-prefix=&#34;fas&#34; data-icon=&#34;external-link-alt&#34;
             class=&#34;svg-inline--fa fa-external-link-alt fa-w-16&#34; role=&#34;img&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;
@@ -31,7 +31,7 @@
             &lt;/path&gt;
         &lt;/svg&gt;&lt;/span&gt; &lt;/a&gt;
  that I could easily delete some of this:&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;zeitgeist-daemon --quit
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;zeitgeist-daemon --quit
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Now check that it&amp;rsquo;s not running:&lt;/p&gt;</description>
     </item>
   </channel>
