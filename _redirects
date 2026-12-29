@@ -176,7 +176,7 @@
 /tag/rblcheck/ /tag/mail/ 301
 /tag/redhat/ /tag/linux/ 301
 /tag/renovate/ /tag/devops/ 301
-/tag/rsync/ /tag/backup/
+/tag/rsync/ /tag/backup/ 301
 /tag/scite/ /tag/tools/ 301
 /tag/scsi/ /tag/linux/ 301
 /tag/selfsigned/ /tag/openssl/ 301
@@ -184,7 +184,7 @@
 /tag/sles/ /tag/linux/ 301
 /tag/slowloris/ /tag/security/ 301
 /tag/smartctl/ /tag/linux/ 301
-/tag/snapshot/ /tag/backup/
+/tag/snapshot/ /tag/backup/ 301
 /tag/spdy/ /tag/nginx/ 301
 /tag/urxvt/ /tag/tools/ 301
 /tag/vagrant/ /tag/tools/ 301
