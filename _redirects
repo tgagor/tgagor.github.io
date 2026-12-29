@@ -125,10 +125,10 @@
 /tag/backports/ /tag/debian/ 301
 /tag/badblocks/ /tag/linux/ 301
 /tag/bittorrent/ / 301
-/tag/btsync/ /tag/bittorrent/ 301
+/tag/btsync/ / 301
 /tag/ca/ /tag/openssl/ 301
 /tag/cache/ /tag/linux/ 301
-/tag/cgi/ /tag/awstats/ 301
+/tag/cgi/ /tag/analytics/ 301
 /tag/ci/cd/ /tag/devops/ 301
 /tag/cli/ /tag/bash/ 301
 /tag/conference/ / 301
